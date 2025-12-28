@@ -1,0 +1,1 @@
+const widgets=document.getElementById('widgets');for(let i=0;i<4;i++){const w=document.createElement('div');w.className='widget';w.textContent='Widget '+(i+1);widgets.appendChild(w);}

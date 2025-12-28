@@ -1,0 +1,1 @@
+body{font-family:Inter,Arial;background:#08031a;color:#eae6ff;margin:0}header{padding:18px;text-align:center}#widgets{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;padding:12px} .widget{background:linear-gradient(180deg,#0e0720,#0b0420);padding:14px;border-radius:8px}
